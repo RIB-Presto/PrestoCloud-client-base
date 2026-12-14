@@ -7,8 +7,6 @@ namespace Presto.Cloud.Client.Base;
 
 internal class PrestoCommunication
 {
-  private const int MaxComInsertions = 1000;
-
   CommandLineOptions? m_Options = null;
 
   public PrestoCommunication(CommandLineOptions options)
